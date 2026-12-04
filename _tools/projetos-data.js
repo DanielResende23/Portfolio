@@ -6,7 +6,8 @@ const projetos = [
     alt: ['App de campo no celular e central de tratativa de ocorrências', 'Mobile field app and occurrence handling hub'],
     resumo: ['Ocorrência de entrega tratada em e-mail e planilha, sem prazo nem responsável. App de campo com código de barras, foto e localização, central com processo guiado e fluxos que calculam o SLA e devolvem o protocolo.', 'Delivery issues handled over email and spreadsheets, with no deadline or owner. A field app with barcode, photo and location, a hub with a guided process, and flows that compute the SLA and return the ticket number.'],
     resultado: ['Protocolo na hora, prazos e prioridade calculados no servidor, testado de ponta a ponta.', 'Ticket number on the spot, deadlines and priority computed server-side, tested end to end.'],
-    stack: ['Power Apps', 'Dataverse', 'Power Automate', 'Fluxo de processo|Business process flow'] },
+    stack: ['Power Apps', 'Dataverse', 'Power Automate', 'Fluxo de processo|Business process flow'],
+    extra: ['https://github.com/DanielResende23/nc-ocorrencias/blob/main/docs/passo-a-passo.md', 'Passo a passo', 'Step by step'] },
   { cat: 'dados analise', img: 'capa-edu.jpg', repo: 'https://github.com/DanielResende23/edu-analytics-medallion', kpi: ['71%', 'de evasão em 6 meses quando os 2 sinais aparecem', '71%', 'six-month dropout when both risk signals appear'],
     tag: ['dbt + Airflow + BigQuery · Analytics engineering', 'dbt + Airflow + BigQuery · Analytics engineering'], titulo: ['Analytics de educação: da captação à evasão', 'Education analytics: from enrollment to dropout'],
     alt: ['Dashboard de visão geral de uma escola de pós-graduação, com matrículas, meta e conversão', 'Overview dashboard for an online graduate school, with enrollments, targets and conversion'],
@@ -76,7 +77,7 @@ function render(lang) {
                             <p>${p.resumo[i]}</p>
                             <p class="proj-result"><i class="fa-solid fa-circle-check"></i> <strong>${t.result}:</strong> ${p.resultado[i]}</p>
                             <ul class="proj-stack">${stack}</ul>
-                            <div class="proj-foot"><span class="proj-oss"><i class="fa-solid fa-code-branch"></i> ${t.oss}</span><a href="${p.repo}" target="_blank" rel="noopener"><i class="fa-brands fa-github"></i> ${t.gh}</a></div>
+                            <div class="proj-foot"><span class="proj-oss"><i class="fa-solid fa-code-branch"></i> ${t.oss}</span>${p.extra ? `<a href="${p.extra[0]}" target="_blank" rel="noopener"><i class="fa-solid fa-list-check"></i> ${p.extra[i + 1]}</a>` : ''}<a href="${p.repo}" target="_blank" rel="noopener"><i class="fa-brands fa-github"></i> ${t.gh}</a></div>
                         </div>
                     </article>`;
   }).join('\n');
