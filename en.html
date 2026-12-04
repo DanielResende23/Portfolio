@@ -732,113 +732,155 @@
             <p class="pipeline-note reveal">Microsoft Fabric · Databricks · Azure · Power BI · Git, Azure DevOps and deployment pipelines (DEV / TST / PRD)</p>
         </section>
 
-        <section class="portfolio" id="portfolio">
+                                                        <section class="portfolio" id="portfolio">
             <div class="linha reveal">
                 <div></div>
-                <h6>Projects</h6>
-
+                <h6>Projects </h6>
             </div>
-            <h2 class="reveal">Analytics, data <br> engineering and AI</h2>
+            <h2 class="reveal">Analytics, data engineering <br> and AI</h2>
+            <p class="proj-lead reveal">Fictional or public data. The code and documentation for each project are on GitHub.</p>
             <div class="cardprojetos">
-                <div class="feature-grid three reveal">
-                    <article class="feature-card">
-                        <a class="feature-img" href="https://github.com/danielresende23/fabric-lakehouse-medallion" target="_blank" rel="noopener">
-                            <img src="./Imagens/projeto-fabric-workspace.jpg" alt="Microsoft Fabric workspace with lakehouse, semantic model and report connected to GitHub" loading="lazy">
+                <div class="proj-tabs reveal" role="group" aria-label="Filter projects by area">
+                    <button type="button" class="proj-tab on" data-filter="todos">All <span>8</span></button>
+                    <button type="button" class="proj-tab" data-filter="plataforma">Power Platform <span>2</span></button>
+                    <button type="button" class="proj-tab" data-filter="dados">Data engineering <span>4</span></button>
+                    <button type="button" class="proj-tab" data-filter="ia">AI <span>2</span></button>
+                    <button type="button" class="proj-tab" data-filter="analise">Data analysis <span>2</span></button>
+                </div>
+                <div class="proj-grid reveal">
+                    <article class="proj-card" data-cat="plataforma">
+                        <a class="proj-img" href="https://github.com/DanielResende23/nc-ocorrencias" target="_blank" rel="noopener">
+                            <img src="./Imagens/capa-nc-ocorrencias.jpg" alt="Mobile field app and occurrence handling hub" loading="lazy">
+                            <span class="proj-new">New</span>
                         </a>
-                        <div class="feature-body">
-                            <span class="feature-tag">Microsoft Fabric · Data engineering</span>
+                        <div class="proj-body">
+                            <div class="proj-kpi"><strong>2 apps</strong><span>and 2 integrated flows</span></div>
+                            <span class="proj-tag">Power Platform · Power Apps</span>
+                            <h3>NC Ocorrências</h3>
+                            <p>Delivery issues handled over email and spreadsheets, with no deadline or owner. A field app with barcode, photo and location, a hub with a guided process, and flows that compute the SLA and return the ticket number.</p>
+                            <p class="proj-result"><i class="fa-solid fa-circle-check"></i> <strong>Result:</strong> Ticket number on the spot, deadlines and priority computed server-side, tested end to end.</p>
+                            <ul class="proj-stack"><li>Power Apps</li><li>Dataverse</li><li>Power Automate</li><li>Business process flow</li></ul>
+                            <div class="proj-foot"><span class="proj-oss"><i class="fa-solid fa-code-branch"></i> Open source</span><a href="https://github.com/DanielResende23/nc-ocorrencias" target="_blank" rel="noopener"><i class="fa-brands fa-github"></i> View on GitHub</a></div>
+                        </div>
+                    </article>
+                    <article class="proj-card" data-cat="dados analise">
+                        <a class="proj-img" href="https://github.com/DanielResende23/edu-analytics-medallion" target="_blank" rel="noopener">
+                            <img src="./Imagens/capa-edu.jpg" alt="Overview dashboard for an online graduate school, with enrollments, targets and conversion" loading="lazy">
+                            
+                        </a>
+                        <div class="proj-body">
+                            <div class="proj-kpi"><strong>71%</strong><span>six-month dropout when both risk signals appear</span></div>
+                            <span class="proj-tag">dbt + Airflow + BigQuery · Analytics engineering</span>
+                            <h3>Education analytics: from enrollment to dropout</h3>
+                            <p>A fictional online graduate school with 7 sources. Bronze, Silver and Gold in dbt, an Airflow DAG and a semantic model in PBIP/TMDL, running on DuckDB and BigQuery with the same numbers.</p>
+                            <p class="proj-result"><i class="fa-solid fa-circle-check"></i> <strong>Result:</strong> Late first payment and low learning-platform activity in month one explain dropout, early enough for retention to act.</p>
+                            <ul class="proj-stack"><li>dbt</li><li>Airflow</li><li>BigQuery</li><li>Power BI</li><li>PBIP / TMDL</li></ul>
+                            <div class="proj-foot"><span class="proj-oss"><i class="fa-solid fa-code-branch"></i> Open source</span><a href="https://github.com/DanielResende23/edu-analytics-medallion" target="_blank" rel="noopener"><i class="fa-brands fa-github"></i> View on GitHub</a></div>
+                        </div>
+                    </article>
+                    <article class="proj-card" data-cat="dados">
+                        <a class="proj-img" href="https://github.com/danielresende23/fabric-lakehouse-medallion" target="_blank" rel="noopener">
+                            <img src="./Imagens/capa-fabric.jpg" alt="Microsoft Fabric workspace with lakehouse, semantic model and report connected to GitHub" loading="lazy">
+                            
+                        </a>
+                        <div class="proj-body">
+                            <div class="proj-kpi"><strong>R$ 108K</strong><span>in lost revenue found</span></div>
+                            <span class="proj-tag">Microsoft Fabric · Data engineering</span>
                             <h3>Medallion Lakehouse on Fabric</h3>
-                            <p><strong>Problem:</strong> how much e-commerce revenue is lost to cancellations and late deliveries, and where it is concentrated.</p>
-                            <p><strong>Solution:</strong> Data Pipeline and PySpark notebooks across Bronze, Silver and Gold with a data quality quarantine, a star schema and a Direct Lake semantic model versioned in TMDL.</p>
-                            <p><strong>Result:</strong> R$ 108K in lost revenue and 6.8% of orders delivered late, concentrated in the North and Northeast of Brazil.</p>
-                            <ul class="feature-stack"><li>Fabric</li><li>PySpark</li><li>Direct Lake</li><li>TMDL</li><li>Git</li></ul>
-                            <div class="feature-links">
-                                <a href="https://github.com/danielresende23/fabric-lakehouse-medallion" target="_blank" rel="noopener"><i class="fa-brands fa-github"></i> View on GitHub</a>
-                            </div>
+                            <p>How much e-commerce revenue is lost to cancellations and late deliveries. Bronze, Silver and Gold with a quality quarantine and a Direct Lake model in TMDL.</p>
+                            <p class="proj-result"><i class="fa-solid fa-circle-check"></i> <strong>Result:</strong> 6.8% of orders delivered late, concentrated in the North and Northeast of Brazil.</p>
+                            <ul class="proj-stack"><li>Fabric</li><li>PySpark</li><li>Direct Lake</li><li>TMDL</li><li>Git</li></ul>
+                            <div class="proj-foot"><span class="proj-oss"><i class="fa-solid fa-code-branch"></i> Open source</span><a href="https://github.com/danielresende23/fabric-lakehouse-medallion" target="_blank" rel="noopener"><i class="fa-brands fa-github"></i> View on GitHub</a></div>
                         </div>
                     </article>
-                    <article class="feature-card">
-                        <a class="feature-img" href="https://github.com/danielresende23/databricks-delta-unity-catalog" target="_blank" rel="noopener">
-                            <img src="./Imagens/projeto-databricks-tlc.jpg" alt="Incremental Medallion pipeline on Databricks" loading="lazy">
+                    <article class="proj-card" data-cat="dados">
+                        <a class="proj-img" href="https://github.com/danielresende23/databricks-delta-unity-catalog" target="_blank" rel="noopener">
+                            <img src="./Imagens/capa-databricks.jpg" alt="Incremental Medallion pipeline on Databricks" loading="lazy">
+                            
                         </a>
-                        <div class="feature-body">
-                            <span class="feature-tag">Databricks · Data engineering</span>
+                        <div class="proj-body">
+                            <div class="proj-kpi"><strong>15M</strong><span>trips in the fact table</span></div>
+                            <span class="proj-tag">Databricks · Data engineering</span>
                             <h3>Delta Lake & Unity Catalog</h3>
-                            <p><strong>Problem:</strong> process millions of New York City taxi trips incrementally, with guaranteed quality and governance.</p>
-                            <p><strong>Solution:</strong> Lakeflow Declarative Pipelines with Auto Loader, expectations with quarantine, SCD2 and a star schema, governed in Unity Catalog and deployed with Asset Bundles and GitHub Actions.</p>
-                            <p><strong>Result:</strong> a fact table with 15 million trips and a quality gate that blocks the job when data fails.</p>
-                            <ul class="feature-stack"><li>Databricks</li><li>Delta Lake</li><li>PySpark</li><li>Unity Catalog</li><li>CI/CD</li></ul>
-                            <div class="feature-links">
-                                <a href="https://github.com/danielresende23/databricks-delta-unity-catalog" target="_blank" rel="noopener"><i class="fa-brands fa-github"></i> View on GitHub</a>
-                            </div>
+                            <p>New York taxi trips processed incrementally, with Auto Loader, SCD2 and a star schema governed in Unity Catalog.</p>
+                            <p class="proj-result"><i class="fa-solid fa-circle-check"></i> <strong>Result:</strong> A quality gate that blocks the job when data fails.</p>
+                            <ul class="proj-stack"><li>Databricks</li><li>Delta Lake</li><li>PySpark</li><li>Unity Catalog</li><li>CI/CD</li></ul>
+                            <div class="proj-foot"><span class="proj-oss"><i class="fa-solid fa-code-branch"></i> Open source</span><a href="https://github.com/danielresende23/databricks-delta-unity-catalog" target="_blank" rel="noopener"><i class="fa-brands fa-github"></i> View on GitHub</a></div>
                         </div>
                     </article>
-                    <article class="feature-card">
-                        <a class="feature-img" href="https://github.com/danielresende23/semantic-model-ai-agent" target="_blank" rel="noopener">
-                            <img src="./Imagens/projeto-ai-alertas.jpg" alt="Weekly late-delivery series with detected anomalies and an alert with an AI-generated root-cause hypothesis" loading="lazy">
+                    <article class="proj-card" data-cat="ia plataforma">
+                        <a class="proj-img" href="https://github.com/danielresende23/semantic-model-ai-agent" target="_blank" rel="noopener">
+                            <img src="./Imagens/capa-ai-alertas.jpg" alt="Weekly late-delivery series with detected anomalies and an alert with an AI-generated root-cause hypothesis" loading="lazy">
+                            
                         </a>
-                        <div class="feature-body">
-                            <span class="feature-tag">Power BI + AI · Automation</span>
+                        <div class="proj-body">
+                            <div class="proj-kpi"><strong>30</strong><span>anomalies, each with an action</span></div>
+                            <span class="proj-tag">Power BI + AI · Automation</span>
                             <h3>AI-ready semantic model</h3>
-                            <p><strong>Problem:</strong> the dashboard shows how much was lost, but not which week broke the pattern, why, or who has to act.</p>
-                            <p><strong>Solution:</strong> anomaly monitors on Fabric, root-cause hypothesis and recommended action with Fabric AI functions, an alert to the owner through Power Automate and a Data Agent over the Copilot-ready model.</p>
-                            <p><strong>Result:</strong> 30 anomalies over two years, 10 of them high priority, each with an owner, evidence and a next step.</p>
-                            <ul class="feature-stack"><li>Copilot</li><li>Data Agent</li><li>AI functions</li><li>Power Automate</li><li>TMDL</li></ul>
-                            <div class="feature-links">
-                                <a href="https://github.com/danielresende23/semantic-model-ai-agent" target="_blank" rel="noopener"><i class="fa-brands fa-github"></i> View on GitHub</a>
-                            </div>
+                            <p>The dashboard shows how much was lost, but not which week broke the pattern. Anomalies on Fabric, AI-explained root cause, an alert to the owner and a Data Agent over the model.</p>
+                            <p class="proj-result"><i class="fa-solid fa-circle-check"></i> <strong>Result:</strong> 10 of the 30 anomalies over two years are high priority, each with an owner and a next step.</p>
+                            <ul class="proj-stack"><li>Copilot</li><li>Data Agent</li><li>AI functions</li><li>Power Automate</li><li>TMDL</li></ul>
+                            <div class="proj-foot"><span class="proj-oss"><i class="fa-solid fa-code-branch"></i> Open source</span><a href="https://github.com/danielresende23/semantic-model-ai-agent" target="_blank" rel="noopener"><i class="fa-brands fa-github"></i> View on GitHub</a></div>
                         </div>
                     </article>
-                    <article class="feature-card">
-                        <a class="feature-img" href="https://github.com/danielresende23/dbt-marketing-analytics" target="_blank" rel="noopener">
-                            <img src="./Imagens/projeto-dbt-marketing.jpg" alt="dbt project lineage, from media and CRM sources to the performance marts" loading="lazy">
+                    <article class="proj-card" data-cat="dados">
+                        <a class="proj-img" href="https://github.com/danielresende23/dbt-marketing-analytics" target="_blank" rel="noopener">
+                            <img src="./Imagens/capa-dbt-marketing.jpg" alt="dbt project lineage, from media and CRM sources to the performance marts" loading="lazy">
+                            
                         </a>
-                        <div class="feature-body">
-                            <span class="feature-tag">dbt + DuckDB · Data modeling</span>
+                        <div class="proj-body">
+                            <div class="proj-kpi"><strong>63</strong><span>quality tests</span></div>
+                            <span class="proj-tag">dbt + DuckDB · Data modeling</span>
                             <h3>Multichannel marketing with dbt</h3>
-                            <p><strong>Problem:</strong> Google Ads, Meta Ads, GA4 and CRM exports that do not match, with messy UTMs, repeated rows and duplicated leads.</p>
-                            <p><strong>Solution:</strong> dbt staging, intermediate and marts with a star schema, UTM rules in seeds, 63 tests (including spend reconciled to the cent) and lineage docs.</p>
-                            <p><strong>Result:</strong> trustworthy CPL, CAC and ROAS. Platforms reported 20% more conversions than the CRM, and the deep dive showed CPL rose 45% because of the landing page, not the auction.</p>
-                            <ul class="feature-stack"><li>dbt</li><li>DuckDB</li><li>SQL</li><li>Tests</li><li>CI</li></ul>
-                            <div class="feature-links">
-                                <a href="https://github.com/danielresende23/dbt-marketing-analytics" target="_blank" rel="noopener"><i class="fa-brands fa-github"></i> View on GitHub</a>
-                            </div>
+                            <p>Google Ads, Meta Ads, GA4 and CRM exports that do not match. Staging, intermediate and marts in a star schema, with spend reconciled to the cent.</p>
+                            <p class="proj-result"><i class="fa-solid fa-circle-check"></i> <strong>Result:</strong> Trustworthy CPL, CAC and ROAS: platforms reported 20% more conversions than the CRM.</p>
+                            <ul class="proj-stack"><li>dbt</li><li>DuckDB</li><li>SQL</li><li>Tests</li><li>CI</li></ul>
+                            <div class="proj-foot"><span class="proj-oss"><i class="fa-solid fa-code-branch"></i> Open source</span><a href="https://github.com/danielresende23/dbt-marketing-analytics" target="_blank" rel="noopener"><i class="fa-brands fa-github"></i> View on GitHub</a></div>
                         </div>
                     </article>
-                    <article class="feature-card">
-                        <a class="feature-img" href="https://github.com/danielresende23/cx-performance-analytics" target="_blank" rel="noopener">
-                            <img src="./Imagens/projeto-cx-performance.jpg" alt="Customer support Weekly Business Review with KPIs, volume, SLA and CSAT" loading="lazy">
+                    <article class="proj-card" data-cat="analise">
+                        <a class="proj-img" href="https://github.com/danielresende23/cx-performance-analytics" target="_blank" rel="noopener">
+                            <img src="./Imagens/capa-cx-performance.jpg" alt="Customer support Weekly Business Review with KPIs, volume, SLA and CSAT" loading="lazy">
+                            
                         </a>
-                        <div class="feature-body">
-                            <span class="feature-tag">SQL + Python · Customer support performance</span>
+                        <div class="proj-body">
+                            <div class="proj-kpi"><strong>6.7%</strong><span>error on the demand forecast</span></div>
+                            <span class="proj-tag">SQL + Python · Customer support performance</span>
                             <h3>Customer Support Analytics</h3>
-                            <p><strong>Problem:</strong> support SLA collapsed and leadership needed the cause, an action plan and the capacity required for the coming weeks.</p>
-                            <p><strong>Solution:</strong> KPIs defined once in SQL, a deep dive by reason, segment and contract, a Holt-Winters forecast with backtest, a capacity plan and a code-generated weekly review.</p>
-                            <p><strong>Result:</strong> a single customer group explained practically the whole rise in contacts. A forecast with 6.7% error and an agent plan for July and August.</p>
-                            <ul class="feature-stack"><li>SQL</li><li>DuckDB</li><li>Python</li><li>Forecast</li><li>KPIs</li></ul>
-                            <div class="feature-links">
-                                <a href="https://github.com/danielresende23/cx-performance-analytics" target="_blank" rel="noopener"><i class="fa-brands fa-github"></i> View on GitHub</a>
-                            </div>
+                            <p>Support SLA collapsed and leadership needed the cause. KPIs defined once in SQL, a deep dive, a forecast with backtest and a capacity plan.</p>
+                            <p class="proj-result"><i class="fa-solid fa-circle-check"></i> <strong>Result:</strong> A single customer group explained almost the whole rise in contacts.</p>
+                            <ul class="proj-stack"><li>SQL</li><li>DuckDB</li><li>Python</li><li>Forecast</li><li>KPIs</li></ul>
+                            <div class="proj-foot"><span class="proj-oss"><i class="fa-solid fa-code-branch"></i> Open source</span><a href="https://github.com/danielresende23/cx-performance-analytics" target="_blank" rel="noopener"><i class="fa-brands fa-github"></i> View on GitHub</a></div>
                         </div>
                     </article>
-                    <article class="feature-card">
-                        <a class="feature-img" href="https://github.com/danielresende23/kpi-rag-agent" target="_blank" rel="noopener">
-                            <img src="./Imagens/projeto-rag-agent.jpg" alt="AI agent chat answering why SLA dropped, citing its source" loading="lazy">
+                    <article class="proj-card" data-cat="ia">
+                        <a class="proj-img" href="https://github.com/danielresende23/kpi-rag-agent" target="_blank" rel="noopener">
+                            <img src="./Imagens/capa-rag-agent.jpg" alt="AI agent chat answering why SLA dropped, citing its source" loading="lazy">
+                            
                         </a>
-                        <div class="feature-body">
-                            <span class="feature-tag">Generative AI · RAG + SQL</span>
+                        <div class="proj-body">
+                            <div class="proj-kpi"><strong>15/15</strong><span>correct answers in the evaluation</span></div>
+                            <span class="proj-tag">Generative AI · RAG + SQL</span>
                             <h3>KPI agent with RAG</h3>
-                            <p><strong>Problem:</strong> answers about SLA, causes and capacity were spread across the dashboard, policies and post-mortems, and a generic chatbot makes numbers up.</p>
-                            <p><strong>Solution:</strong> a function calling agent that searches the docs with embeddings and queries the KPI tables with read-only SQL, running on Gemini or OpenAI.</p>
-                            <p><strong>Result:</strong> 15 of 15 correct answers in the evaluation, the right document in every search, and "not found" when the question is out of scope.</p>
-                            <ul class="feature-stack"><li>Gemini</li><li>OpenAI</li><li>RAG</li><li>Function calling</li><li>Python</li></ul>
-                            <div class="feature-links">
-                                <a href="https://github.com/danielresende23/kpi-rag-agent" target="_blank" rel="noopener"><i class="fa-brands fa-github"></i> View on GitHub</a>
-                            </div>
+                            <p>Answers spread across the dashboard, policies and post-mortems, and a generic chatbot that makes numbers up. An agent with embedding search and read-only SQL.</p>
+                            <p class="proj-result"><i class="fa-solid fa-circle-check"></i> <strong>Result:</strong> The right document in every search, and "not found" when the question is out of scope.</p>
+                            <ul class="proj-stack"><li>Gemini</li><li>OpenAI</li><li>RAG</li><li>Function calling</li><li>Python</li></ul>
+                            <div class="proj-foot"><span class="proj-oss"><i class="fa-solid fa-code-branch"></i> Open source</span><a href="https://github.com/danielresende23/kpi-rag-agent" target="_blank" rel="noopener"><i class="fa-brands fa-github"></i> View on GitHub</a></div>
                         </div>
                     </article>
                 </div>
             </div>
+            <script>
+                document.querySelectorAll('.proj-tab').forEach(function (b) {
+                    b.addEventListener('click', function () {
+                        document.querySelectorAll('.proj-tab').forEach(function (x) { x.classList.toggle('on', x === b); });
+                        var f = b.dataset.filter;
+                        document.querySelectorAll('.proj-card').forEach(function (c) {
+                            c.hidden = !(f === 'todos' || c.dataset.cat.split(' ').indexOf(f) > -1);
+                        });
+                    });
+                });
+            </script>
         </section>
 
         <section class="portfolio dashboards" id="dashboards">
@@ -1021,7 +1063,7 @@
                     <span>Power BI & DAX</span>
                     <div>
                         <i class="fa-solid fa-chart-column"></i>
-                        <p>Advanced DAX, Power Query (M), Paginated Reports, subscriptions, apps, RLS, REST API, HTML/SVG, DAX Studio and Python dashboards with Streamlit, Dash and Plotly.</p>
+                        <p>DAX avançado, Power Query (M), Paginated Reports, assinaturas, apps, RLS, REST API, HTML/SVG, DAX Studio e dashboards em Python com Streamlit, Dash e Plotly.</p>
                     </div>
                 </div>
 
@@ -1032,14 +1074,14 @@
                     <span>SQL & Python</span>
                     <div>
                         <i class="fa-solid fa-code"></i>
-                        <p>Advanced SQL, SAP, SQL Server, Oracle, APIs, Python (pandas, NumPy, scikit-learn), time series, dbt and Snowflake to integrate, prepare and analyze data.</p>
+                        <p>SQL avançado, SAP, SQL Server, Oracle, APIs, Python (pandas, NumPy, scikit-learn), séries temporais, dbt e Snowflake para integrar, preparar e analisar dados.</p>
                     </div>
                 </div>
                 <div class="card">
                     <span>AI & Automation</span>
                     <div>
                         <i class="fa-solid fa-wand-magic-sparkles"></i>
-                        <p>Copilot, Copilot Studio, RAG agents, OpenAI and Anthropic APIs, Azure OpenAI, prompt engineering, Power Apps, Power Automate and n8n.</p>
+                        <p>Copilot, Copilot Studio, agentes com RAG, APIs da OpenAI e da Anthropic, Azure OpenAI, engenharia de prompts, Power Apps, Power Automate e n8n.</p>
                     </div>
                 </div>
                 <div class="card  ">

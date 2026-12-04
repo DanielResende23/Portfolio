@@ -3791,3 +3791,59 @@ main > section {
         padding: 22px;
     }
 }
+
+/* Projetos: grade com filtros e resultado em destaque */
+.proj-lead { color: var(--muted); font-size: 15px; margin: 10px auto 0; max-width: 1040px; text-align: left; }
+.proj-tabs { display: flex; flex-wrap: wrap; gap: 10px; margin: 26px auto 26px; max-width: 1040px; }
+.proj-tab {
+    background: transparent; border: 1px solid rgba(255, 255, 255, 0.18); border-radius: 999px; color: var(--muted);
+    cursor: pointer; font-family: inherit; font-size: 14px; font-weight: 500; padding: 8px 18px; transition: all .2s ease;
+}
+.proj-tab span { color: #FF8A3D; font-weight: 700; margin-left: 4px; }
+.proj-tab:hover { border-color: var(--accent); color: #fff; }
+.proj-tab.on { background: var(--accent); border-color: var(--accent); color: #06111A; font-weight: 600; }
+.proj-tab.on span { color: #06111A; }
+.proj-grid { display: grid; gap: 22px; grid-template-columns: repeat(3, minmax(0, 1fr)); margin: 0 auto; max-width: 1040px; }
+.proj-card {
+    background: #101923; border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 16px; display: flex;
+    flex-direction: column; overflow: hidden; transition: transform .25s ease, border-color .25s ease, box-shadow .25s ease;
+}
+.proj-card[hidden] { display: none; }
+.proj-card:hover { border-color: rgba(23, 199, 184, 0.55); box-shadow: 0 18px 44px rgba(0, 0, 0, 0.4); transform: translateY(-4px); }
+.proj-img { display: block; position: relative; }
+.proj-img img { aspect-ratio: 16 / 9; display: block; height: auto; object-fit: cover; width: 100%; }
+.proj-badge {
+    background: rgba(6, 17, 26, 0.9); border: 1px solid rgba(255, 138, 61, 0.65); border-radius: 10px; bottom: 10px;
+    left: 10px; padding: 6px 12px; position: absolute;
+}
+.proj-badge strong { color: #FF8A3D; display: block; font-size: 19px; font-weight: 800; line-height: 1.1; }
+.proj-badge span { color: #cfd9df; display: block; font-size: 10.5px; line-height: 1.25; }
+.proj-new { background: #FF8A3D; border-radius: 999px; color: #06111A; font-size: 11px; font-weight: 700; padding: 3px 11px; position: absolute; right: 10px; top: 10px; }
+.proj-body { display: flex; flex: 1; flex-direction: column; padding: 16px 18px 16px; }
+.proj-tag { color: var(--accent-strong); font-size: 11px; font-weight: 600; letter-spacing: 1.4px; text-transform: uppercase; }
+.proj-body h3 { font-size: 18px; margin-top: 5px; }
+.proj-body p { color: var(--muted); font-size: 13px; line-height: 1.55; margin-top: 8px; }
+.proj-result { background: rgba(255, 138, 61, 0.08); border-left: 3px solid #FF8A3D; border-radius: 6px; color: #e6ecef !important; padding: 8px 10px; }
+.proj-result i { color: #FF8A3D; margin-right: 4px; }
+.proj-stack { display: flex; flex-wrap: wrap; gap: 6px; list-style: none; margin: 12px 0 0; padding: 0; }
+.proj-stack li { border: 1px solid rgba(23, 199, 184, 0.4); border-radius: 999px; color: #d9f7f4; font-size: 11px; padding: 3px 10px; }
+.proj-foot { align-items: center; border-top: 1px solid rgba(255, 255, 255, 0.08); display: flex; justify-content: space-between; margin-top: auto; padding-top: 12px; }
+.proj-body .proj-stack + .proj-foot { margin-top: 14px; }
+.proj-oss { color: #8FA3B0; font-size: 11.5px; }
+.proj-oss i { color: var(--accent-strong); margin-right: 4px; }
+.proj-foot a { color: #FF8A3D; font-size: 13px; font-weight: 600; }
+.proj-foot a:hover { color: #fff; }
+@media (max-width: 980px) { .proj-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 620px) {
+    .proj-grid { grid-template-columns: 1fr; }
+    .proj-tabs { flex-wrap: nowrap; overflow-x: auto; padding-bottom: 6px; }
+    .proj-tab { flex: none; }
+}
+.proj-kpi { align-items: baseline; display: flex; flex-wrap: wrap; gap: 4px 10px; margin-bottom: 8px; }
+.proj-kpi strong { color: #FF8A3D; font-size: 30px; font-weight: 800; line-height: 1; }
+.proj-kpi span { color: #cfd9df; font-size: 12.5px; }
+.proj-grid, .proj-tabs, .proj-lead { max-width: 1120px; }
+.cardprojetos { min-width: 0; width: 100%; }
+.proj-tabs, .proj-grid, .proj-lead { min-width: 0; width: 100%; }
+.proj-card, .proj-body { min-width: 0; }
+.proj-body p, .proj-body h3 { overflow-wrap: anywhere; }
